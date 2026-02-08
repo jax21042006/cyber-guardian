@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CyberGuardian</string>
+    <string name="onboarding_title_1">CyberGuardian</string>
+    <string name="onboarding_subtitle_1">Secure Parental Control</string>
+    <string name="onboarding_title_2">Monitor Device Activity</string>
+    <string name="onboarding_subtitle_2">Track app usage, screen time, and online activity</string>
+    <string name="onboarding_title_3">Detect Cyber Threats</string>
+    <string name="onboarding_subtitle_3">Identify unsafe apps and phishing attempts</string>
+    <string name="onboarding_title_4">Control &amp; Protect</string>
+    <string name="onboarding_subtitle_4">Block harmful content and set limits</string>
+</resources>
